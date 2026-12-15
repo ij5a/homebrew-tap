@@ -1,26 +1,26 @@
 class Subrosa < Formula
   desc "Persistent, private memory for Claude Code"
   homepage "https://github.com/ij5a/subrosa"
-  version "0.34.0"
+  version "0.34.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ij5a/subrosa/releases/download/v0.34.0/subrosa-v0.34.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c2a0ff58cd1f1c8c22aa96ba39721a1042bf63902cdd89b77c3e72a0ac0dc262"
+      url "https://github.com/ij5a/subrosa/releases/download/v0.34.1/subrosa-v0.34.1-aarch64-apple-darwin.tar.gz"
+      sha256 "17e6c3fc1997ed12216ce4dee4e6f87e77976e5a6508b89998df34b37358c4dd"
     else
-      url "https://github.com/ij5a/subrosa/releases/download/v0.34.0/subrosa-v0.34.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e4cf941e0f7e5f28d3b731fc5de5cfd7821e320b3569663acf364bee8abddacd"
+      url "https://github.com/ij5a/subrosa/releases/download/v0.34.1/subrosa-v0.34.1-x86_64-apple-darwin.tar.gz"
+      sha256 "f88cdc7a83aab0bf087961d41928634baed1b20d37bfc8196e0ee83119f71f26"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ij5a/subrosa/releases/download/v0.34.0/subrosa-v0.34.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f04b6d637d4abe0a5c673ae4d867431dd80dfc8cf2f7880b48e0c9f0767a27f6"
+      url "https://github.com/ij5a/subrosa/releases/download/v0.34.1/subrosa-v0.34.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c13d747e4c0f48424c1726cc5cc5e4bf1741a88e1609239b8b3126652ea2c0b4"
     else
-      url "https://github.com/ij5a/subrosa/releases/download/v0.34.0/subrosa-v0.34.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ec53070e1d974dff0a5ce08eb506b0bebbf9367b90cbfd195d170fa45c0e7604"
+      url "https://github.com/ij5a/subrosa/releases/download/v0.34.1/subrosa-v0.34.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c97134b8a0bd3e9ec01edc7c8207e9d6bdc138f8839a7b78107275c24b85d58e"
     end
   end
 
